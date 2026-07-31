@@ -35,4 +35,4 @@ A web-based tool to generate custom datasets with full control over:
 git clone https://github.com/your-username/dataset-generator.git
 cd dataset-generator
 pip install -r requirements.txt
-streamlit run app.pypi
+streamlit run app.py
